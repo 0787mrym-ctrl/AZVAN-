@@ -1,1 +1,17 @@
-
+{
+  "name": "azvan-backend",
+  "version": "1.9.0",
+  "description": "AZVAN Backend Server for Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "firebase-admin": "^12.6.0",
+    "helmet": "^8.0.0"
+  }
+}
